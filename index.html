@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yoosuf Visuals — Photography</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+
+<div id="cur-dot"></div>
+<div id="cur-ring"></div>
+
+<!-- ══════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════ -->
+<nav id="nav">
+  <span class="nav-brand">Y<span>.</span>Visuals</span>
+  <div class="nav-links">
+    <a id="nl-home"     class="on"  onclick="go('home')">Home</a>
+    <a id="nl-projects"             onclick="go('projects')">Work</a>
+    <a id="nl-contact"              onclick="go('contact')">Contact</a>
+  </div>
+  <button class="nav-hire" onclick="go('contact')">Hire me</button>
+</nav>
+
+<!-- LIGHTBOX -->
+<div id="lb">
+  <button id="lb-close" onclick="closeLB()" aria-label="Close">✕</button>
+  <img id="lb-img" src="" alt="">
+  <div id="lb-meta">
+    <div id="lb-client"></div>
+    <div id="lb-date"></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     HOME
+══════════════════════════════════════════ -->
+<div class="page on" id="home-page">
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-body">
+      <div class="hero-chip">Maldives · Commercial Photography</div>
+      <h1 class="hero-h1">
+        The art of<br>
+        <em><span class="type-wrap" id="tw">products</span><span class="caret"></span></em><br>
+        beautifully told
+      </h1>
+      <p class="hero-sub">I'm Yoosuf — capturing authentic moments and turning them into visuals that speak gently but stay with you.</p>
+      <div class="hero-btns">
+        <a class="btn-gold" onclick="go('projects')">
+          View work
+          <svg width="13" height="7" viewBox="0 0 13 7" fill="none"><path d="M0 3.5h11M8 1l3 2.5L8 6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+        </a>
+        <a class="btn-ghost" onclick="go('contact')">Get in touch</a>
+      </div>
+    </div>
+    <div class="scroll-pill">
+      <div class="sp-track"><div class="sp-dot"></div></div>
+      <span class="sp-label">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about-section">
+    <div>
+      <div class="sec-label rv">About me</div>
+      <h2 class="about-h2 rv d1">Seeing the<br>world <em>differently</em></h2>
+      <p class="about-p rv d2">For the past year, I've been learning to see the world through my lens — quiet details, soft light, and moments that feel genuinely real. Based in the Maldives, I work with brands to craft visuals that elevate their identity.</p>
+      <p class="about-p rv d2">Whether it's a still product on a warm surface or the fleeting frame of golden-hour light — every subject deserves to be seen at its most honest.</p>
+      <div class="about-quote rv d3">
+        <span class="qmark">"</span>
+        <p>I try to shape moments into visuals that speak gently but stay with you long after you've seen them.</p>
+      </div>
+    </div>
+    <div class="rv d1">
+      <div class="photo-wrap">
+        <div class="photo-inner">
+          <img src="https://onuniverse-assets.imgix.net/157d3e05-e1af-4d67-a98f-5829b63826d1?auto=compress,format&fit=crop&w=700&q=85" alt="Yoosuf" loading="lazy">
+        </div>
+        <div class="photo-badge">
+          <div class="pb-num">18</div>
+          <div class="pb-txt">Years old</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services-section">
+    <div class="services-inner">
+      <div class="services-head">
+        <div>
+          <div class="sec-label rv">What I offer</div>
+          <h2 class="services-h2 rv d1">Creative <em>services</em></h2>
+        </div>
+        <p class="services-sub rv d2">From product shoots to brand stories — I help you look your best.</p>
+      </div>
+      <div class="services-grid">
+        <div class="svc-card rv">
+          <div class="svc-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M3 9a2 2 0 012-2h1l2-3h8l2 3h1a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+          </div>
+          <div class="svc-name">Photography</div>
+          <div class="svc-desc">Product, food, portrait — every shot crafted with intention and light.</div>
+          <div class="svc-tag">Core service</div>
+        </div>
+        <div class="svc-card rv d1">
+          <div class="svc-icon">
+            <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <div class="svc-name">Brand Visuals</div>
+          <div class="svc-desc">Cohesive visual content that elevates your brand across every platform.</div>
+          <div class="svc-tag">Popular</div>
+        </div>
+        <div class="svc-card rv d2">
+          <div class="svc-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          </div>
+          <div class="svc-name">Social Content</div>
+          <div class="svc-desc">Feed-worthy images optimised for Instagram, TikTok and beyond.</div>
+          <div class="svc-tag">High demand</div>
+        </div>
+        <div class="svc-card rv d3">
+          <div class="svc-icon">
+            <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <div class="svc-name">Collaborations</div>
+          <div class="svc-desc">Open to creative partnerships with brands, agencies and artists.</div>
+          <div class="svc-tag">Let's talk</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED WORK -->
+  <section class="featured-section">
+    <div class="sec-row">
+      <div>
+        <div class="sec-label rv">Selected work</div>
+        <h2 class="feat-h2 rv d1">Recent <em>projects</em></h2>
+      </div>
+      <a class="btn-ghost rv d2" onclick="go('projects')" style="opacity:1;transform:none;flex-shrink:0;">
+        All work
+        <svg width="12" height="7" viewBox="0 0 12 7" fill="none"><path d="M0 3.5h10M7 1l3 2.5L7 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+      </a>
+    </div>
+    <div class="proj-grid" id="feat-grid"></div>
+  </section>
+
+  <footer>
+    <div class="f-brand">Yoosuf <span>Visuals</span></div>
+    <div class="f-copy">© 2026 Yoosuf Visuals · Maldives</div>
+  </footer>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PROJECTS
+══════════════════════════════════════════ -->
+<div class="page" id="projects-page">
+  <div class="page-hdr">
+    <div class="sec-label">Portfolio</div>
+    <h1>Client <em>Projects</em></h1>
+    <div class="chips" id="chips">
+      <button class="chip on" onclick="filter('all',this)">All</button>
+      <button class="chip"    onclick="filter('Island Roaster',this)">Island Roaster</button>
+      <button class="chip"    onclick="filter('Misk Layali',this)">Misk Layali</button>
+      <button class="chip"    onclick="filter('Steak and Coffee Bar',this)">Steak &amp; Coffee</button>
+    </div>
+  </div>
+  <div class="masonry" id="masonry"></div>
+  <footer>
+    <div class="f-brand">Yoosuf <span>Visuals</span></div>
+    <div class="f-copy">© 2026 Yoosuf Visuals · Maldives</div>
+  </footer>
+</div>
+
+<!-- ══════════════════════════════════════════
+     CONTACT
+══════════════════════════════════════════ -->
+<div class="page" id="contact-page">
+  <div class="contact-inner">
+    <div class="contact-left">
+      <div class="sec-label">Let's talk</div>
+      <h1>Let's create<br>something <em>remarkable</em></h1>
+      <p>Available for commercial photography, product shoots, food &amp; beverage, and creative collaborations. Based in the Maldives.</p>
+      <div class="cinfo">
+        <div>
+          <div class="ci-label">Email</div>
+          <div class="ci-val"><a href="mailto:visualsyoosuf968@gmail.com">visualsyoosuf968@gmail.com</a></div>
+        </div>
+        <div>
+          <div class="ci-label">Location</div>
+          <div class="ci-val">Maldives, Indian Ocean</div>
+        </div>
+        <div>
+          <div class="ci-label">Response time</div>
+          <div class="ci-val">Within 24 hours</div>
+        </div>
+      </div>
+      <div class="soc-row">
+        <a href="https://www.instagram.com/yoosuf.visuals" target="_blank" class="soc-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>
+          Instagram
+        </a>
+        <a href="https://www.tiktok.com/@yoosuf.visuals" target="_blank" class="soc-btn">
+          <svg width="11" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.75a4.85 4.85 0 01-1.01-.06z"/></svg>
+          TikTok
+        </a>
+      </div>
+    </div>
+
+    <div class="form-panel">
+      <div class="form-title">Send an enquiry</div>
+      <form onsubmit="send(event)">
+        <div class="frow">
+          <div class="fg"><label>First name</label><input type="text" placeholder="Ahmed" required></div>
+          <div class="fg"><label>Last name</label><input type="text" placeholder="Ali" required></div>
+        </div>
+        <div class="fg"><label>Email</label><input type="email" placeholder="you@email.com" required></div>
+        <div class="fg">
+          <label>Project type</label>
+          <select>
+            <option value="">Select…</option>
+            <option>Product Photography</option>
+            <option>Food &amp; Beverage</option>
+            <option>Brand / Commercial</option>
+            <option>Portrait</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="fg"><label>Message</label><textarea placeholder="Tell me about your project…" required></textarea></div>
+        <button type="submit" class="submit-btn">
+          Send message
+          <svg width="13" height="7" viewBox="0 0 13 7" fill="none"><path d="M0 3.5h11M8 1l3 2.5L8 6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+        </button>
+        <div class="form-ok" id="form-ok">✦ &nbsp;Thank you! I'll respond within 24 hours.</div>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+</body>
+</html>
